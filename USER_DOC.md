@@ -38,8 +38,8 @@ srcs/.env
 ```
 
 It contains the domain, database settings and WordPress account configuration.
-
-Keep this file private and do not commit credentials to a public repository.
+(should create it base on .example)
+cause it a private, should not commit credentials to a public repository.
 
 ## Persistent Data
 

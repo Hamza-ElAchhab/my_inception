@@ -16,7 +16,8 @@ my_inception/
 ├── DEV_DOC.md
 ├── USER_DOC.md
 └── srcs/
-    ├── .env
+    ├── .gitignore
+    ├── .env.example
     ├── docker-compose.yml
     └── requirements/
         ├── mariadb/
@@ -46,7 +47,7 @@ Add the following entry to `/etc/hosts`:
 127.0.0.1 hel-achh.42.fr
 ```
 
-Configure `srcs/.env`, then run:
+Configure (create) `srcs/.env`, then run:
 
 ```bash
 make
@@ -62,7 +63,7 @@ make down         # Stop and remove containers
 make down_v       # Remove containers and volumes
 make remove_imgs  # Remove project images
 make clean        # Clean containers, volumes and images
-make re       # Remove containers, volumes and images, and start again
+make re           # Remove containers, volumes and images, and start again
 ```
 
 Equivalent Compose command:
@@ -105,7 +106,7 @@ These are named volumes using the local driver with bind-backed host directories
 - No ready-made service images.
 - NGINX is the only published entry point, on port 443.
 - Dedicated Docker bridge network.
-- Named volumes for persistent data.
+- Named volumes (onfigurated by bind mount) for persistent data.
 - `restart: on-failure` restart policy.
 - No host networking or Docker links.
 - WordPress has an administrator and a second user.

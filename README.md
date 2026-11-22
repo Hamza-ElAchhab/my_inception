@@ -97,12 +97,10 @@ This project uses named volumes with the local driver and bind-backed storage, k
 ### Documentation and References
 
 - Docker: https://docs.docker.com/
-- Docker Compose: https://docs.docker.com/compose/
-- Dockerfile best practices: https://docs.docker.com/build/building/best-practices/
 - NGINX: https://nginx.org/en/docs/
 - WordPress: https://wordpress.org/documentation/
 - WP-CLI: https://wp-cli.org/
-- MariaDB: https://mariadb.com/kb/
+- MariaDB: https://mariadb.org/documentation/
 
 ### AI Usage
 
