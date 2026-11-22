@@ -35,7 +35,7 @@ services:
       DATABASE_NAME: ${DATABASE_NAME}
       DATABASE_USER_NAME: ${DATABASE_USER_NAME}
       DATABASE_USER_PASSWORD: ${DATABASE_USER_PASSWORD}
-      DOMAIN_NAME: ${URL}
+      URL: ${URL}
       WORDPRESS_ADMIN_NAME: ${WORDPRESS_ADMIN_NAME}
       WORDPRESS_ADMIN_EMAIL: ${WORDPRESS_ADMIN_EMAIL}
       WORDPRESS_ADMIN_PASSWORD: ${WORDPRESS_ADMIN_PASSWORD}
@@ -56,6 +56,8 @@ services:
       - 443:443
     container_name: nginx_cntr
     restart: on-failure
+    environment:
+      DN: ${DN}
 
 
 
@@ -77,13 +79,4 @@ volumes:
 
 networks:
   project_network:
-
-
-
-
-
-# mount --type=none --bind /source /destination
-# mount --bind /source /destination
-# the same, we are in the same fs type in --bind
-# o: bind, docker dont do a namevolume
 

@@ -1,4 +1,4 @@
-# install the base img, and install the database service, and copy our script into cntr, and run it.
+# install the base img, and install the database service, and copy our script into cntr, and start when run cntr.
 
 FROM debian:bookworm
 
