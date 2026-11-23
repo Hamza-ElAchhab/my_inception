@@ -1,5 +1,4 @@
 
--> names hardcode
 
 
 Walk me through one page load from browser to database and back?
@@ -8,6 +7,5 @@ Any credentials, API keys, or passwords found in your Git repository
 
 check if yours are good practice and why.
 
-You can store your variables (as a domain name) in an environment
-variable file like .env
+
 

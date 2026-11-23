@@ -23,5 +23,4 @@ RUN chmod +x /script.sh
 
 RUN chmod 777 -R /wordpress
 
-
 ENTRYPOINT ["/script.sh"]
