@@ -13,7 +13,7 @@ fi
 
 
 if [ ! -f /already_core_installed ];then
-    php /my_cli core install --allow-root --path="/wordpress" --url=${URL} --title="MY WORDPRESS SITE" \
+    php /my_cli core install --allow-root --path="/wordpress" --url=${URL} --title=${TITLE} \
         --admin_user=${WORDPRESS_ADMIN_NAME} --admin_email=${WORDPRESS_ADMIN_EMAIL} --admin_password=${WORDPRESS_ADMIN_PASSWORD}
     touch /already_core_installed
 fi
