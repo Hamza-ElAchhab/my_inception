@@ -18,7 +18,7 @@ services:
       DATABASE_USER_NAME: ${DATABASE_USER_NAME}
       DATABASE_USER_PASSWORD: ${DATABASE_USER_PASSWORD}
       DB_ROOT_PASS: ${DB_ROOT_PASS}
-    restart: on-failure
+    restart: on-failure:10
 
 
 
@@ -44,7 +44,7 @@ services:
       WORDPRESS_USER_PASS: ${WORDPRESS_USER_PASS}
       TITLE: ${TITLE}
       DB_ROOT_PASS: ${DB_ROOT_PASS}
-    restart: on-failure
+    restart: on-failure:10
 
 
 
@@ -58,7 +58,7 @@ services:
     ports:
       - 443:443
     container_name: nginx_cntr
-    restart: on-failure
+    restart: on-failure:10
     environment:
       DN: ${DN}
 
