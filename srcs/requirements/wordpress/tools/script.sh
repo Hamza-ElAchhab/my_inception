@@ -1,8 +1,13 @@
 #!/bin/bash
 
+set -e
 
-sleep 4
 
+i=0
+while ! mariadb-admin ping --host=mariadb -u${DATABASE_USER_NAME} -p${DB_ROOT_PASS} && ((i < 40)); do
+    sleep 1
+    i=$((i + 1))
+done
 
 
 if [ ! -f "/wordpress/wp-config.php" ]; then
@@ -34,5 +39,7 @@ php /my_cli --allow-root --path=/wordpress option update home ${URL}
 
 sed -i "s|^listen =.*|listen = 0.0.0.0:9000|" /etc/php/8.2/fpm/pool.d/www.conf
 
+
+chown www-data -R /wordpress
 
 exec php-fpm8.2 --nodaemonize

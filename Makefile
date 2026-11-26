@@ -33,4 +33,10 @@ clean: down_v remove_imgs
 re: clean all
 
 
-.PHONY: build up down down_v remove_imgs
+rm_vol_data:
+	sudo rm -rf /home/hel-achh/data
+	sudo mkdir -p /home/hel-achh/data/wordpress
+	sudo mkdir -p /home/hel-achh/data/mariadb
+
+
+.PHONY: build up down down_v remove_imgs rm_vol_data

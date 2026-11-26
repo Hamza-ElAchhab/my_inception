@@ -1,0 +1,30 @@
+
+
+add set -e
+Exit Status.
+Bash --> يقرأ set -e
+كي فعّل خيار  -> errexit فـ shell ديالو
+
+
+rm_vol_data:
+	sudo rm -rf /home/hel-achh/data
+readme
+
+
+where do you will use private key.
+
+الترتيب كامل
+TLS 1.2 + ECDHE-RSA
+1. ClientHello: Versions + Cipher Suites + ClientRandom.
+2. ServerHello: TLS version + Cipher Suite + ServerRandom.
+3. Certificate: السيرفر كيرسل الشهادة اللي فيها RSA Public Key.
+4. ServerKeyExchange: السيرفر كيرسل ECDHE Public Key المؤقت، موقّع بـ RSA Private Key.
+5. Client كيتحقق من التوقيع باستعمال RSA Public Key.
+6. Client كينشئ ECDHE Key Pair ديالو وكيرسل Public Key داخل ClientKeyExchange.
+7. Client وServer كيحسبو نفس Shared Secret.
+8. Shared Secret + ClientRandom + ServerRandom → Master Secret.
+9. Master Secret → Traffic Keys.
+10. Handshake كيسالي، وHTTP كيولي مشفّر باستعمال Traffic Keys.
+
+
+restart the policy 5 time

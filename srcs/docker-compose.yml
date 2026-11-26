@@ -17,6 +17,7 @@ services:
       DATABASE_NAME: ${DATABASE_NAME}
       DATABASE_USER_NAME: ${DATABASE_USER_NAME}
       DATABASE_USER_PASSWORD: ${DATABASE_USER_PASSWORD}
+      DB_ROOT_PASS: ${DB_ROOT_PASS}
     restart: on-failure
 
 
@@ -42,6 +43,7 @@ services:
       WORDPRESS_USER: ${WORDPRESS_USER}
       WORDPRESS_USER_PASS: ${WORDPRESS_USER_PASS}
       TITLE: ${TITLE}
+      DB_ROOT_PASS: ${DB_ROOT_PASS}
     restart: on-failure
 
 

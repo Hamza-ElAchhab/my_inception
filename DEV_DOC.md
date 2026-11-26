@@ -47,7 +47,10 @@ Add the following entry to `/etc/hosts`:
 127.0.0.1 hel-achh.42.fr
 ```
 
-Configure (create) `srcs/.env`, then run:
+Before starting the infrastructure, create your environment file from the example:
+cp .env.example .env
+
+Configure `srcs/.env`, then run:
 
 ```bash
 make

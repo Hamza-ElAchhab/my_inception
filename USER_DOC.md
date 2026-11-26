@@ -3,7 +3,7 @@
 ## What the Stack Provides
 
 - **Website:** WordPress at `https://hel-achh.42.fr`
-- **Administration panel:** `https://hel-achh.42.fr/wp-admin`
+- **Administration panel:** `https://hel-achh.42.fr/wp-admin/`
 - **Database:** MariaDB, used internally by WordPress.
 - **Web server:** NGINX provides HTTPS using a self-signed TLS certificate.
 
@@ -30,6 +30,13 @@ make re       # Remove containers, volumes and images, and start again
 4. Log in using the administrator credentials configured in `srcs/.env`.
 
 ## Configuration
+
+Create the environment file from the example:
+
+```bash
+cp .env.example .env
+```
+Edit the file and configure the required domain, database credentials, and WordPress account settings
 
 The environment file is:
 
@@ -80,3 +87,19 @@ Test HTTPS:
 ```bash
 curl -k https://hel-achh.42.fr/
 ```
+
+## Usefull CMDs :
+
+-> docker compose -f srcs/docker-compose.yml build
+
+-> docker compose -f srcs/docker-compose.yml up -d
+
+-> docker compose -f srcs/docker-compose.yml stop
+
+-> docker compose -f srcs/docker-compose.yml start
+
+-> docker compose -f srcs/docker-compose.yml down
+
+-> docker compose -f srcs/docker-compose.yml ps
+
+-> docker compose -f srcs/docker-compose.yml logs
