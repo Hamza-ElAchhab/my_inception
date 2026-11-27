@@ -3,6 +3,7 @@
 # check if already init or not, then run the server and create a database and a user and give him perm to database
 # then shutdown the temp proccess and run it with a main proccess
 
+
 set -e
 
 
@@ -10,7 +11,7 @@ if [ ! -f /var/lib/mysql/initialized ]; then
     mariadbd --user=mysql &
 
     i=0
-    while ! mariadb-admin ping && ((i < 40)); do
+    while ! mariadb-admin ping && ((i < 30)); do
         sleep 1
         i=$((i + 1))
     done
