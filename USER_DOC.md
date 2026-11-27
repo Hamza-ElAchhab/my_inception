@@ -3,12 +3,14 @@
 ## What the Stack Provides
 
 - **Website:** WordPress at `https://hel-achh.42.fr`
-- **Administration panel:** `https://hel-achh.42.fr/wp-admin/`
+- **Login Page:** `https://hel-achh.42.fr/wp-login.php`
+- **Administration panel:** `https://hel-achh.42.fr/wp-admin`
 - **Database:** MariaDB, used internally by WordPress.
 - **Web server:** NGINX provides HTTPS using a self-signed TLS certificate.
 
 ## Start and Stop
 
+Some CMDs From Makefile
 Run these commands from the project root:
 
 ```bash

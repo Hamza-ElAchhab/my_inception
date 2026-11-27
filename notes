@@ -1,11 +1,4 @@
 
-
-add set -e
-Exit Status.
-Bash --> يقرأ set -e
-كي فعّل خيار  -> errexit فـ shell ديالو
-
-
 rm_vol_data:
 	sudo rm -rf /home/hel-achh/data
 readme
@@ -25,7 +18,4 @@ TLS 1.2 + ECDHE-RSA
 8. Shared Secret + ClientRandom + ServerRandom → Master Secret.
 9. Master Secret → Traffic Keys.
 10. Handshake كيسالي، وHTTP كيولي مشفّر باستعمال Traffic Keys.
-
-
-restart the policy 5 time
 
