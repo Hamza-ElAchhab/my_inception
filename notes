@@ -1,8 +1,4 @@
 
-rm_vol_data:
-	sudo rm -rf /home/hel-achh/data
-readme
-
 
 where do you will use private key.
 
